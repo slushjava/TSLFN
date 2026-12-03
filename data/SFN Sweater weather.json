@@ -1,0 +1,38 @@
+{
+    "id": 149038069,
+    "mobile": true,
+    "name": "SFN sweater weather",
+    "author": "velvetOwo",
+    "creators": ["velvetOwo"],
+    "verifier": "VelvetOwo",
+    "verification": "https://youtu.be/xGldw5SQYGY?is=-PJLgEJMBKLaiFiF",
+  
+    "percentToQualify": 100,
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "7H9IG",
+            "link": "https://www.youtube.com/watch?v=VF9OyGBccPg",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "Ido",
+            "link": "https://medal.tv/games/geometry-dash/clips/nFK9nFtTQc-TQl369?invite=cr-MSxUVmMsMzkxMTgwMzk1",
+            "percent": 100,
+            "hz": 100
+        },
+        {
+            "user": "zylogmdd",
+            "link": "https://youtu.be/mrG_EDQzUyQ?si=wMqk_zzan5T9GLU5",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "bloom",
+            "link": "https://medal.tv/games/geometry-dash/clips/nGb2esDPXdfynaYyH?invite=cr-MSwxWHYsNTQyMzI1NzE1",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
