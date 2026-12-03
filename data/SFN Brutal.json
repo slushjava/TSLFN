@@ -1,0 +1,18 @@
+{
+    "id": 150851750,
+    "name": "SFN Brutal",
+    "author": "ChillaxGD",
+    "creators": ["ChillaxGD"],
+    "verifier": "Mase",
+    "verification": "https://youtu.be/s464DswJUMI",
+    "percentToQualify": "100",
+    "password": "free to copy",
+    "records": [
+        {
+            "user": "mase",
+            "link": "https://www.youtube.com/watch?v=7GgQwYlWg1U",
+            "percent": 100,
+            "hz": 480
+        }
+    ]
+}
