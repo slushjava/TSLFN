@@ -6,18 +6,12 @@
     },
     {
         "role": "admin",
-        "name": "List Admin/mod: 00thestrongest",
-        "link": "https://www.youtube.com/@00thestrongest"
-    },
+        "name": "List Admin: slush",
+        "link": "https://www.youtube.com/@slushiegd"
     {
         "role": "admin",
-        "name": "List Admin/mod: velvetgd",
-        "link": "https://www.youtube.com/@velvetGD-K4K7"
-    },
-    {
-        "role": "helper",
-        "name": "List Helper: velvetgd",
-        "link": "https://www.youtube.com/@velvetGD-K4K7"
+        "name": "List Admin/mod: 00thestrongest",
+        "link": "https://www.youtube.com/@00thestrongest"
     },
     {
         "role": "helper",
@@ -25,13 +19,8 @@
         "link": "https://www.youtube.com/@willstergd"
     },
     {
-        "role": "trial",
-        "name": "Trial List Helper: velvetgd",
-        "link": "https://www.youtube.com/@velvetGD-K4K7"
-    },
-    {
         "role": "dev",
-        "name": "List Coder: velvetgd",
-        "link": "https://www.youtube.com/@velvetGD-K4K7"
+        "name": "List Coder: slush",
+        "link": "https://www.youtube.com/@slushiegd"
     }
 ]
