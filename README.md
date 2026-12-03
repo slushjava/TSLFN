@@ -1,4 +1,6 @@
-# Welcome to the Geometry Dash Shitty List template!
+# Welcome to the Geometry Dash Shitty List For Noobs!
+
+# Fixed by @slushjava
 
 # FAQ
 
@@ -6,16 +8,8 @@
 
 ### Website FAQ
 
-Can I use the Shitty List template?
-
-- Sure. Credits to the shitty list are embedded onto this template so keep that in.
-
-The website isn't loading! What can I do?
-
-- Since no webhost is perfect, downtime is expected. You can either wait till the
-  website is back online or you can do some behind the scene stuff and run it
-  locally.
-
+Can I upload levels here?
+- Of course! Just join the discord server here: https://discord.gg/YZmT5PxQT
 ---
 
 ### Usage FAQ
